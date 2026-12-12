@@ -146,6 +146,4 @@ curl -X POST http://127.0.0.1:5000/api/career/recommend \
 - Future work: calendar integration for deadlines, real course catalogue APIs, and
   speech-based mock interviews.
 
-## Team
-
-<!-- Add team member names and roles here -->
+## Team - Shadow-force
