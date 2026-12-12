@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Futureforge AI</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Futureforge AI</h1>
+    <span id="mode-badge" class="badge">checking…</span>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar">
+      <button class="active" data-tab="dashboard">Dashboard</button>
+      <button data-tab="students">Student Management</button>
+      <button data-tab="performance">Performance Prediction</button>
+      <button data-tab="admissions">Admission Assistant</button>
+      <button data-tab="career">Career Recommender</button>
+      <button data-tab="resume">Resume Analyzer</button>
+      <button data-tab="interview">Interview Prep</button>
+      <button data-tab="learning">Learning Path</button>
+    </nav>
+
+    <main>
+      <section id="dashboard" class="tab active">
+        <h2>Overview</h2>
+        <div id="stats" class="stats"></div>
+      </section>
+
+      <section id="students" class="tab">
+        <h2>Student Management</h2>
+        <form id="student-form" class="card form-grid">
+          <input name="name" placeholder="Full name" required />
+          <input name="email" type="email" placeholder="Email" required />
+          <input name="program" placeholder="Program (e.g. B.Tech CSE)" />
+          <input name="semester" type="number" min="1" max="12" placeholder="Semester" />
+          <input name="attendance" type="number" min="0" max="100" step="any" placeholder="Attendance %" />
+          <input name="avg_score" type="number" min="0" max="100" step="any" placeholder="Average score %" />
+          <input name="study_hours" type="number" min="0" max="168" step="any" placeholder="Study hours / week" />
+          <input name="on_time_submissions" type="number" min="0" max="100" step="any" placeholder="On-time submissions %" />
+          <input name="skills" placeholder="Skills (comma separated)" />
+          <input name="interests" placeholder="Interests (comma separated)" />
+          <input name="target_career" placeholder="Target career (optional)" />
+          <button type="submit">Save student</button>
+          <p id="student-msg" class="hint wide"></p>
+        </form>
+        <div class="card">
+          <table id="students-table">
+            <thead>
+              <tr><th>Name</th><th>Email</th><th>Program</th><th>Attendance</th><th>Avg score</th><th></th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div id="student-insights"></div>
+      </section>
+
+      <section id="performance" class="tab">
+        <h2>Student Performance Prediction</h2>
+        <div class="card row">
+          <select id="perf-select"></select>
+          <button id="perf-btn">Predict risk</button>
+        </div>
+        <div id="perf-result"></div>
+      </section>
+
+      <section id="admissions" class="tab">
+        <h2>AI Admission Assistant</h2>
+        <form id="admission-form" class="card row">
+          <input name="question" placeholder="e.g. What documents do I need to apply?" required />
+          <button type="submit">Ask</button>
+        </form>
+        <div id="admission-result"></div>
+      </section>
+
+      <section id="career" class="tab">
+        <h2>Career Recommendation Engine</h2>
+        <form id="career-form" class="card form-grid">
+          <textarea name="skills" rows="3" placeholder="Your skills, e.g. python, sql, excel"></textarea>
+          <input name="interests" placeholder="Interests, e.g. data, design, security" />
+          <button type="submit">Recommend careers</button>
+        </form>
+        <div id="career-result"></div>
+      </section>
+
+      <section id="resume" class="tab">
+        <h2>AI Resume Analyzer</h2>
+        <form id="resume-form" class="card form-grid" enctype="multipart/form-data">
+          <input type="file" name="file" accept=".pdf,.docx,.txt" />
+          <input name="target_role" placeholder="Target role, e.g. Data Analyst" />
+          <textarea name="text" rows="6" class="wide" placeholder="…or paste your resume text here"></textarea>
+          <button type="submit">Analyze resume</button>
+        </form>
+        <div id="resume-result"></div>
+      </section>
+
+      <section id="interview" class="tab">
+        <h2>AI Interview Preparation</h2>
+        <div class="card row">
+          <select id="iv-role">
+            <option value="software engineer">Software Engineer</option>
+            <option value="data analyst">Data Analyst</option>
+            <option value="product manager">Product Manager</option>
+            <option value="general">General</option>
+          </select>
+          <select id="iv-type">
+            <option value="all">Technical + behavioral</option>
+            <option value="technical">Technical</option>
+            <option value="behavioral">Behavioral</option>
+          </select>
+          <button id="iv-btn">Generate questions</button>
+        </div>
+        <div id="iv-questions"></div>
+      </section>
+
+      <section id="learning" class="tab">
+        <h2>Personalized Learning Path</h2>
+        <form id="learning-form" class="card form-grid">
+          <input name="target_career" placeholder="Target career, e.g. Data Analyst" required />
+          <input name="current_skills" placeholder="Skills you already have" />
+          <label>Duration (weeks)<input name="weeks" type="number" min="1" max="52" value="12" /></label>
+          <label>Hours per week<input name="hours_per_week" type="number" min="1" max="60" value="6" /></label>
+          <button type="submit">Generate plan</button>
+        </form>
+        <div id="learning-result"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+{
+  "careers": [
+    {
+      "title": "Data Analyst",
+      "description": "Turns raw data into insights that guide business decisions using statistics and visualization.",
+      "skills": ["python", "sql", "excel", "statistics", "data visualization", "pandas"],
+      "interests": ["data", "analytics", "numbers", "business"],
+      "courses": ["SQL for data analysis", "Python for data science", "Data visualization fundamentals"]
+    },
+    {
+      "title": "Machine Learning Engineer",
+      "description": "Designs, trains and deploys machine learning models in production systems.",
+      "skills": ["python", "machine learning", "statistics", "pandas", "deep learning", "git"],
+      "interests": ["ai", "research", "data", "algorithms"],
+      "courses": ["Machine learning foundations", "Deep learning specialization", "MLOps basics"]
+    },
+    {
+      "title": "Frontend Developer",
+      "description": "Builds responsive, accessible user interfaces for web applications.",
+      "skills": ["html", "css", "javascript", "react", "git", "responsive design"],
+      "interests": ["design", "web", "ui", "user experience"],
+      "courses": ["Modern JavaScript", "React fundamentals", "Responsive web design"]
+    },
+    {
+      "title": "Backend Developer",
+      "description": "Builds the server-side logic, APIs and databases that power applications.",
+      "skills": ["python", "sql", "rest apis", "docker", "git", "databases"],
+      "interests": ["systems", "servers", "web", "architecture"],
+      "courses": ["REST API design", "Database design", "Docker for developers"]
+    },
+    {
+      "title": "Cybersecurity Analyst",
+      "description": "Monitors, detects and responds to threats to protect organizational systems.",
+      "skills": ["networking", "linux", "security fundamentals", "python", "incident response"],
+      "interests": ["security", "hacking", "networks", "systems"],
+      "courses": ["Network security basics", "Linux administration", "Incident response essentials"]
+    },
+    {
+      "title": "Product Manager",
+      "description": "Defines what to build and why, balancing user needs, data and business goals.",
+      "skills": ["communication", "market research", "roadmapping", "data analysis", "stakeholder management"],
+      "interests": ["business", "strategy", "users", "leadership"],
+      "courses": ["Product management fundamentals", "User research methods", "Agile product delivery"]
+    },
+    {
+      "title": "Digital Marketing Specialist",
+      "description": "Plans and runs online campaigns across search, social and content channels.",
+      "skills": ["seo", "content writing", "social media", "google analytics", "copywriting"],
+      "interests": ["marketing", "social media", "branding", "writing"],
+      "courses": ["SEO fundamentals", "Google Analytics certification", "Content marketing strategy"]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "faqs": [
+    {
+      "question": "How do I apply for admission?",
+      "answer": "Create an account on the admissions portal, complete the online application form, upload your documents and pay the application fee. You will receive an application ID by email.",
+      "tags": ["apply", "application", "admission", "process", "portal"]
+    },
+    {
+      "question": "What documents are required for admission?",
+      "answer": "You typically need your previous mark sheets, a transfer or leaving certificate, a government-issued ID, a passport-size photograph and proof of category if applicable.",
+      "tags": ["documents", "required", "certificate", "marksheet", "id"]
+    },
+    {
+      "question": "What are the eligibility criteria?",
+      "answer": "Eligibility depends on the program. Undergraduate programs generally require completion of higher secondary education with the minimum aggregate specified for that course.",
+      "tags": ["eligibility", "criteria", "requirements", "minimum", "marks"]
+    },
+    {
+      "question": "When are the application deadlines?",
+      "answer": "Application windows open each intake cycle and are published on the admissions calendar. Late applications may be accepted in some programs with a late fee.",
+      "tags": ["deadline", "date", "last date", "schedule", "intake"]
+    },
+    {
+      "question": "What is the application fee?",
+      "answer": "The application fee varies by program and category. Payment is made online by card, UPI or net banking during submission.",
+      "tags": ["fee", "cost", "payment", "price"]
+    },
+    {
+      "question": "Are scholarships available?",
+      "answer": "Merit-based and need-based scholarships are offered each year. Eligible students are assessed automatically using their application and entrance scores.",
+      "tags": ["scholarship", "financial aid", "funding", "merit", "waiver"]
+    },
+    {
+      "question": "Is hostel accommodation available?",
+      "answer": "Hostel accommodation is available on a first-come, first-served basis for outstation students. Apply through the hostel section of the student portal after receiving an admission offer.",
+      "tags": ["hostel", "accommodation", "stay", "housing"]
+    },
+    {
+      "question": "How can I track my application status?",
+      "answer": "Log in to the admissions portal with your application ID to see the current status, pending documents and any interview or counselling schedule.",
+      "tags": ["status", "track", "portal", "application id"]
+    },
+    {
+      "question": "Who do I contact for help?",
+      "answer": "Reach the admissions office by email at admissions@example.edu or by phone during office hours, Monday to Friday, 9 AM to 5 PM.",
+      "tags": ["contact", "help", "support", "office", "email", "phone"]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "software engineer": {
+    "technical": [
+      "Explain the difference between a process and a thread.",
+      "What is the time complexity of binary search, and why?",
+      "How would you design a URL shortener at a high level?",
+      "What is the difference between SQL and NoSQL databases? When would you choose each?",
+      "Explain REST and how it differs from GraphQL."
+    ],
+    "behavioral": [
+      "Tell me about a time you debugged a difficult production issue.",
+      "Describe a project where you had to learn a new technology quickly.",
+      "Tell me about a disagreement with a teammate and how you resolved it."
+    ]
+  },
+  "data analyst": {
+    "technical": [
+      "How do you handle missing values in a dataset?",
+      "Explain the difference between INNER JOIN and LEFT JOIN.",
+      "What is overfitting, and how would you detect it?",
+      "How would you choose between a bar chart and a line chart?"
+    ],
+    "behavioral": [
+      "Describe a time your analysis changed a business decision.",
+      "How do you explain complex findings to non-technical stakeholders?"
+    ]
+  },
+  "product manager": {
+    "technical": [
+      "How would you measure the success of a new feature?",
+      "Walk me through how you would prioritise a backlog of 20 features.",
+      "How would you investigate a sudden 15% drop in user retention?"
+    ],
+    "behavioral": [
+      "Tell me about a product you launched. What went wrong and what did you learn?",
+      "Describe a time you had to say no to an important stakeholder."
+    ]
+  },
+  "general": {
+    "technical": [
+      "What are your strongest technical skills, and how did you build them?",
+      "Describe a technical project you are proud of."
+    ],
+    "behavioral": [
+      "Tell me about yourself.",
+      "What is your greatest weakness and how are you working on it?",
+      "Where do you see yourself in five years?",
+      "Describe a time you failed. What did you learn?",
+      "Why do you want to work for this organisation?"
+    ]
+  }
+}
